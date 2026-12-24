@@ -62,19 +62,3 @@ To download the full version with outputs, install [Git LFS](https://git-lfs.com
 - NumPy for signal processing
 
 The notebook was originally developed in Google Colab.
-
-## Authors
-
-Aditya Das†, Sophia Ren†, Samiha Das, Elaine Huang, Sai Sanjay Devi, Ashvik Ghosh, and Larry McMahan (research advisor)
-
-† These authors contributed equally.
-
-All authors are affiliated with the Aspiring Scholars Directed Research Program, Fremont, United States of America.
-
-## Acknowledgements
-
-We would like to thank the Aspiring Scholars Directed Research Program and the Olive Children Foundation for funding this study.
-
-## Future work
-
-Future work will extend this approach to incorporate additional noise models and active eavesdropping strategies, providing a comprehensive platform for evaluating QKD security under realistic operating conditions.
